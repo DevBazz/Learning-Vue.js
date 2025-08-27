@@ -1,11 +1,27 @@
 <script setup>
-import Conditional from './components/Conditional.vue';
-import Perspective from './components/Perspective.vue';
-import Shoping from './components/Shoping-List.vue';
+ import GitHubCard from "./components/GitHubCard.vue"
 </script>
 
 <template>
-  <Shoping />
+  <!-- <FancyButton>
+    <template #icon="{hover}">
+      {{ hover ? '👋🏻' : '❌' }}
+    </template>
+    <strong>Submit Me</strong>
+  </FancyButton> -->
+
+ <div>
+  <GitHubCard username="danielkellyio"></GitHubCard>
+  <GitHubCard username="hootlex"></GitHubCard>
+  <GitHubCard username="MooseSaeed"></GitHubCard>
+ </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+  div{
+    display:flex;
+    flex-direction: column;
+  }
+
+
+</style>
