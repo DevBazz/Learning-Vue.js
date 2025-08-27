@@ -1,11 +1,14 @@
 <script setup>
-import Conditional from './components/Conditional.vue';
-import Perspective from './components/Perspective.vue';
-import Shoping from './components/Shoping-List.vue';
+import FancyButton from './components/FancyButton.vue';
 </script>
 
 <template>
-  <Shoping />
+  <FancyButton>
+    <template #icon="{hover}">
+      {{ hover ? '👋🏻' : '❌' }}
+    </template>
+    <strong>Submit Me</strong>
+  </FancyButton>
 </template>
 
 <style scoped></style>
