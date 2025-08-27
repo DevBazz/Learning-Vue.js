@@ -1,14 +1,27 @@
 <script setup>
-import FancyButton from './components/FancyButton.vue';
+ import GitHubCard from "./components/GitHubCard.vue"
 </script>
 
 <template>
-  <FancyButton>
+  <!-- <FancyButton>
     <template #icon="{hover}">
       {{ hover ? '👋🏻' : '❌' }}
     </template>
     <strong>Submit Me</strong>
-  </FancyButton>
+  </FancyButton> -->
+
+ <div>
+  <GitHubCard username="danielkellyio"></GitHubCard>
+  <GitHubCard username="hootlex"></GitHubCard>
+  <GitHubCard username="MooseSaeed"></GitHubCard>
+ </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+  div{
+    display:flex;
+    flex-direction: column;
+  }
+
+
+</style>
